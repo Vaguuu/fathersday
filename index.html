@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="To My First Hero — A personal Father's Day microsite">
+    <title>To My First Hero</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <!-- LANDING / HERO -->
+    <main id="top">
+      <section id="landing" class="landing" style="background-image: url('./images/bgimage.jpeg');">
+        <div class="landing-overlay"></div>
+        <div class="stars" aria-hidden="true"></div>
+        <div class="landing-inner">
+          <p class="hero-greeting">Happy Father's Day Baba!!</p>
+          <h1 class="hero-title">To My First Hero</h1>
+          <p class="hero-sub">The man who taught me how to walk through life.</p>
+          <button id="openGift" class="btn-primary">Open My Gift</button>
+        </div>
+      </section>
+
+      <!-- SECTION 1 -->
+      <section id="things" class="section">
+        <div class="container">
+          <h2 class="section-heading">A Few Things You Should Know</h2>
+          <div class="cards">
+            <article class="card">
+              <div class="card-emoji">💙</div>
+              <h3 class="card-title">I Notice Your Sacrifices</h3>
+              <p class="card-desc">Even the ones you never talk about.</p>
+            </article>
+
+            <article class="card">
+              <div class="card-emoji">💙</div>
+              <h3 class="card-title">I Remember The Little Things</h3>
+              <p class="card-desc">The rides, the advice, the quiet support.</p>
+            </article>
+
+            <article class="card">
+              <div class="card-emoji">💙</div>
+              <h3 class="card-title">I Am Who I Am Because Of You</h3>
+              <p class="card-desc">Your values shaped the person I am today.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 2: CAROUSEL -->
+      <section id="story" class="section story-section">
+        <div class="container">
+          <h2 class="section-heading">Our Story</h2>
+          <div class="carousel" id="carousel">
+            <button class="carousel-nav prev" aria-label="Previous">‹</button>
+            <div class="carousel-track">
+              <div class="slide"  data-title="Family Photo" data-text="A day I still think about." style="background-image: url('./images/image1.jpg');"></div>
+              <div class="slide"  data-title="Spandan" data-text="You were the first person I looked for." style="background-image: url('./images/image2.jpg');"></div>
+              <div class="slide"  data-title="New Year" data-text="You showed me how to try again." style="background-image: url('./images/image3.jpg');"></div>
+            </div>
+            <button class="carousel-nav next" aria-label="Next">›</button>
+            <div class="carousel-caption" id="carouselCaption">
+              <span id="capYear">2020</span>
+              <strong id="capTitle">Family Trip</strong>
+              <p id="capText">A day I still think about.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: LETTER -->
+      <section id="letter" class="section letter-section">
+        <div class="container">
+          <h2 class="section-heading">If I Never Said It Enough...</h2>
+          <article class="letter">
+            <p class="letter-p">Dear Dad,</p>
+            <p class="letter-p">Thank you for the nights you stayed up, the days you worked longer, and the small smiles that made everything better. You taught me how to be brave without shouting, how to listen without interrupting, and how to stand for what matters.</p>
+            <p class="letter-p">You are the quiet stability in my life. When I doubt myself, I still hear the calm in your voice guiding me forward. When I celebrate, you are the first to clap. Your hands taught me how to build, your words taught me how to be kind, and your example taught me how to be a good person.</p>
+            <p class="letter-p">I may not always say it perfectly, but I carry your lessons every day. Thank you for being my baba.</p>
+            <p class="letter-sign">With all my love,<br><strong>[Vagvedi]</strong></p>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTION 4: FINAL MESSAGE -->
+      <section id="final" class="section final-section">
+        <div class="final-inner">
+          <p class="final-text">No matter how tall I grow,
+            <br> I will always look up to you.</p>
+          <p class="final-sub">Happy Father's Day, Dad 💙</p>
+          <button id="openLetter" class="btn-secondary">Read My Letter</button>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- LETTER POPUP MODAL -->
+    <div id="letterModal" class="letter-modal">
+      <div class="letter-modal-content">
+        <button id="closeLetter" class="letter-modal-close">&times;</button>
+        <article class="letter-modal-body">
+          <p class="letter-p">Dear Dad,</p>
+          <p class="letter-p">Thank you for the nights you stayed up, the days you worked longer, and the small smiles that made everything better. You taught me how to be brave without shouting, how to listen without interrupting, and how to stand for what matters.</p>
+          <p class="letter-p">You are the quiet stability in my life. When I doubt myself, I still hear the calm in your voice guiding me forward. When I celebrate, you are the first to clap. Your hands taught me how to build, your words taught me how to be kind, and your example taught me how to be a good person.</p>
+          <p class="letter-p">I may not always say it perfectly, but I carry your lessons every day. Thank you for being my baba.</p>
+          <p class="letter-sign">With all my love,<br><strong>[Vagvedi]</strong></p>
+        </article>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Made with love by <strong>[Vagvedi]</strong></p>
+        <p class="muted">&copy; <span id="year"></span></p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
